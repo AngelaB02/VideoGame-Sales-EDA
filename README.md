@@ -5,4 +5,4 @@ An exploratory data analysis of 16,500+ global video game titles (`vgsales`) to 
 
 * **Tools Used:** SQL (DuckD, SQLite), Python (Pandas), Tableau Public
 * **Full Analysis & SQL Queries:** [View Jupyter Notebook](videogames-sales-analysis.ipynb) | [View on Kaggle](https://www.kaggle.com/code/angelab02/videogames-sales-analysis)
-* **Interactive Dashboard:** [Live Dashboard on Tableau Public](https://public.tableau.com:9443/views/VideoGameSales_17958105063960/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+* **Interactive Dashboard:** [Live Dashboard on Tableau Public](https://public.tableau.com/app/profile/angela.b02/viz/VideoGameSales_17958105063960/Dashboard1#2)
